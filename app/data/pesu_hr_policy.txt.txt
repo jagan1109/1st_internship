@@ -1,0 +1,5 @@
+PES University (PESU) IT and Onboarding Policy:
+- All Computer Science and Engineering (CSE) students must have a laptop with a minimum of 16GB RAM, an Intel i7 or AMD Ryzen 7 processor, and a 512GB SSD.
+- The campus WiFi network for students is "PESU_WIFI_STUDENT".
+- Official university holidays include Republic Day (Jan 26), Independence Day (Aug 15), and a 2-week winter break in December. Students are allowed up to 3 days of unexcused absence per month.
+- The primary tech stack taught in the 3rd semester is Web Technologies, focusing on the MERN stack (MongoDB, Express, React, Node).
